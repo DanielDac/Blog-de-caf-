@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inicio | BlogDeCafé</title>
+    <meta
+      name="description"
+      content="Blog de café con artículos sobre granos, recetas, bienestar y cursos educativos de preparación."
+    />
+    <meta name="theme-color" content="#784D3C" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Inicio | BlogDeCafé" />
+    <meta
+      property="og:description"
+      content="Blog de café con artículos sobre granos, recetas, bienestar y cursos educativos de preparación."
+    />
+    <meta property="og:locale" content="es_GT" />
+    <meta property="og:site_name" content="BlogDeCafé" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/png" href="extras/favicon.png" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="salto" href="#contenido">Ir al contenido</a>
+    <header class="header">
+      <div class="contenedor">
+        <div class="barra">
+          <a class="logo" href="index.html"
+            ><span class="logo__nombre centrar-texto"
+              >Blog<span class="logo__bold">DeCafé</span></span
+            ></a
+          >
+          <nav class="navegacion" aria-label="Navegación principal">
+            <a href="index.html" class="navegacion__enlace">Inicio</a
+            ><a href="nosotros.html" class="navegacion__enlace">Nosotros</a
+            ><a href="cursos.html" class="navegacion__enlace">Cursos</a
+            ><a href="contacto.html" class="navegacion__enlace">Contacto</a>
+          </nav>
+        </div>
+        <div class="header__texto">
+          <h1 class="no-margin">Blog de café con consejos y cursos</h1>
+          <p class="no-margin">
+            Aprende a preparar café con recetas, técnicas y consejos
+          </p>
+        </div>
+      </div>
+    </header>
+    <div class="contenedor contenido-principal" id="contenido">
+      <main class="blog">
+        <h2>Nuestro Blog</h2>
+        <section class="herramientas" aria-label="Buscar artículos">
+          <label for="buscar">Buscar artículos</label
+          ><input
+            id="buscar"
+            type="search"
+            placeholder="Ej. recetas, arábica, café frío"
+          /><label for="categoria">Categoría</label
+          ><select id="categoria">
+            <option value="">Todas</option>
+            <option>Granos y origen</option>
+            <option>Recetas</option>
+            <option>Bienestar</option></select
+          ><label class="check"
+            ><input id="solo-favoritos" type="checkbox" /> Solo mis favoritos
+            <span id="contador-favoritos"></span
+          ></label>
+          <p id="estado-busqueda" role="status"></p>
+        </section>
+        <article
+          class="entrada"
+          data-articulo="tipos-de-grano"
+          data-categoria="Granos y origen"
+        >
+          <div class="entrada__imagen">
+            <picture
+              ><source srcset="img/blog1.webp" type="image/webp" />
+              <img
+                loading="lazy"
+                src="img/blog1.jpg"
+                alt="Tipos de Grano de Café"
+            /></picture>
+          </div>
+          <div class="entrada__contenido">
+            <span class="etiqueta">Granos y origen</span>
+            <h3 class="no-margin">Tipos de Grano de Café</h3>
+            <p>
+              Conoce las diferencias entre arábica, robusta y otras especies, y
+              aprende a elegir granos según su aroma, tueste y método de
+              preparación.
+            </p>
+            <div class="acciones-blog">
+              <a
+                href="articulo-tipos-de-grano.html"
+                class="boton boton--primario"
+                >Leer entrada</a
+              ><button
+                type="button"
+                class="boton-favorito"
+                data-favorito="tipos-de-grano"
+                aria-pressed="false"
+              >
+                ☆ Guardar favorito
+              </button>
+            </div>
+          </div>
+        </article>
+        <article
+          class="entrada"
+          data-articulo="recetas-de-cafe"
+          data-categoria="Recetas"
+        >
+          <div class="entrada__imagen">
+            <picture
+              ><source srcset="img/blog2.webp" type="image/webp" />
+              <img
+                loading="lazy"
+                src="img/blog2.jpg"
+                alt="3 Deliciosas Recetas de Café"
+            /></picture>
+          </div>
+          <div class="entrada__contenido">
+            <span class="etiqueta">Recetas</span>
+            <h3 class="no-margin">3 Deliciosas Recetas de Café</h3>
+            <p>
+              Tres preparaciones sencillas: café con leche y canela, café frío y
+              mocha casero, con cantidades y pasos claros.
+            </p>
+            <div class="acciones-blog">
+              <a
+                href="articulo-recetas-de-cafe.html"
+                class="boton boton--primario"
+                >Leer entrada</a
+              ><button
+                type="button"
+                class="boton-favorito"
+                data-favorito="recetas-de-cafe"
+                aria-pressed="false"
+              >
+                ☆ Guardar favorito
+              </button>
+            </div>
+          </div>
+        </article>
+        <article
+          class="entrada"
+          data-articulo="beneficios-del-cafe"
+          data-categoria="Bienestar"
+        >
+          <div class="entrada__imagen">
+            <picture
+              ><source srcset="img/blog3.webp" type="image/webp" />
+              <img loading="lazy" src="img/blog3.jpg" alt="Beneficios del Café"
+            /></picture>
+          </div>
+          <div class="entrada__contenido">
+            <span class="etiqueta">Bienestar</span>
+            <h3 class="no-margin">Beneficios del Café</h3>
+            <p>
+              Explora cómo influye la cafeína en la alerta y cómo disfrutar el
+              café con moderación, sin atribuirle propiedades milagrosas.
+            </p>
+            <div class="acciones-blog">
+              <a
+                href="articulo-beneficios-del-cafe.html"
+                class="boton boton--primario"
+                >Leer entrada</a
+              ><button
+                type="button"
+                class="boton-favorito"
+                data-favorito="beneficios-del-cafe"
+                aria-pressed="false"
+              >
+                ☆ Guardar favorito
+              </button>
+            </div>
+          </div>
+        </article>
+        <p id="sin-resultados" hidden>
+          No hay artículos que coincidan con tu búsqueda.
+        </p>
+      </main>
+      <aside class="sidebar">
+        <h2>Nuestros Cursos y Talleres</h2>
+        <ul class="cursos no-padding">
+          <li class="widget-curso">
+            <h3 class="no-margin">Técnicas de extracción de café</h3>
+            <p class="widget-curso__label">
+              Precio: <span class="widget-curso__info">Gratis</span>
+            </p>
+            <p class="widget-curso__label">
+              Cupo de ejemplo: <span class="widget-curso__info">20</span>
+            </p>
+            <a href="curso-extraccion.html" class="boton boton--secundario"
+              >Más información</a
+            >
+          </li>
+          <li class="widget-curso">
+            <h3 class="no-margin">4 Recetas de Café para Principiantes</h3>
+            <p class="widget-curso__label">
+              Precio: <span class="widget-curso__info">Gratis</span>
+            </p>
+            <p class="widget-curso__label">
+              Cupo de ejemplo: <span class="widget-curso__info">20</span>
+            </p>
+            <a
+              href="curso-recetas-principiantes.html"
+              class="boton boton--secundario"
+              >Más información</a
+            >
+          </li>
+        </ul>
+        <a href="cursos.html" class="enlace-texto">Ver todos los cursos →</a>
+      </aside>
+    </div>
+    <footer class="footer">
+      <div class="contenedor">
+        <div class="barra">
+          <a class="logo" href="index.html"
+            ><span class="logo__nombre centrar-texto"
+              >Blog<span class="logo__bold">DeCafé</span></span
+            ></a
+          >
+          <nav class="navegacion" aria-label="Navegación principal">
+            <a href="index.html" class="navegacion__enlace">Inicio</a
+            ><a href="nosotros.html" class="navegacion__enlace">Nosotros</a
+            ><a href="cursos.html" class="navegacion__enlace">Cursos</a
+            ><a href="contacto.html" class="navegacion__enlace">Contacto</a>
+          </nav>
+        </div>
+        <p class="footer__texto">
+          © Copyright ↁ 2022 – 2026 
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller para Tostar y Moler Granos | BlogDeCafé</title>
+    <meta
+      name="description"
+      content="Comprende los perfiles de tueste y cómo elegir la molienda apropiada para cada método."
+    />
+    <meta name="theme-color" content="#784D3C" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Taller para Tostar y Moler Granos | BlogDeCafé"
+    />
+    <meta
+      property="og:description"
+      content="Comprende los perfiles de tueste y cómo elegir la molienda apropiada para cada método."
+    />
+    <meta property="og:locale" content="es_GT" />
+    <meta property="og:site_name" content="BlogDeCafé" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/png" href="extras/favicon.png" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="salto" href="#contenido">Ir al contenido</a>
+    <header class="header">
+      <div class="contenedor">
+        <div class="barra">
+          <a class="logo" href="index.html"
+            ><span class="logo__nombre centrar-texto"
+              >Blog<span class="logo__bold">DeCafé</span></span
+            ></a
+          >
+          <nav class="navegacion" aria-label="Navegación principal">
+            <a href="index.html" class="navegacion__enlace">Inicio</a
+            ><a href="nosotros.html" class="navegacion__enlace">Nosotros</a
+            ><a href="cursos.html" class="navegacion__enlace">Cursos</a
+            ><a href="contacto.html" class="navegacion__enlace">Contacto</a>
+          </nav>
+        </div>
+        <div class="header__texto">
+          <h2 class="no-margin">Blog de café con consejos y cursos</h2>
+          <p class="no-margin">
+            Aprende a preparar café con recetas, técnicas y consejos
+          </p>
+        </div>
+      </div>
+    </header>
+    <main class="contenedor lectura" id="contenido">
+      <a href="cursos.html" class="enlace-texto">← Todos los cursos</a>
+      <h1>Taller para Tostar y Moler Granos</h1>
+      <img
+        loading="lazy"
+        src="img/curso2.jpg"
+        alt="Taller para Tostar y Moler Granos"
+      />
+      <p class="entradilla">
+        Comprende los perfiles de tueste y cómo elegir la molienda apropiada
+        para cada método.
+      </p>
+      <p class="detalle">Nivel inicial · Gratuito · 20 cupos ilustrativos</p>
+      <h2>Temario</h2>
+      <ol class="temario">
+        <li>
+          <strong>Del grano verde al tostado</strong>
+          <p>
+            Reconoce cambios de color, aroma y desarrollo durante el proceso.
+          </p>
+        </li>
+        <li>
+          <strong>Perfiles de tueste</strong>
+          <p>Compara café de tueste claro, medio y oscuro ya preparado.</p>
+        </li>
+        <li>
+          <strong>Molienda</strong>
+          <p>
+            Identifica tamaños finos, medios y gruesos y su efecto sobre la
+            extracción.
+          </p>
+        </li>
+        <li>
+          <strong>Práctica final</strong>
+          <p>
+            Compara dos moliendas con el mismo café y registra los resultados.
+          </p>
+        </li>
+      </ol>
+      <h2>Materiales sugeridos</h2>
+      <p>
+        Muestras de café tostado, molino y equipo de preparación. El tostado
+        requiere equipo apropiado y ventilación; no se exige tostar en casa.
+      </p>
+      <section class="nota">
+        <h2>Inscripción de demostración</h2>
+        <p>
+          No hay clases programadas ni reserva de cupos. Los datos se guardan
+          solo en este navegador y pueden eliminarse aquí.
+        </p>
+        <form id="inscripcion" data-curso="tostado-y-molienda">
+          <label for="nombre-curso">Nombre</label
+          ><input
+            id="nombre-curso"
+            required
+            maxlength="80"
+            autocomplete="name"
+          /><label for="email-curso">Correo electrónico</label
+          ><input
+            id="email-curso"
+            type="email"
+            required
+            maxlength="254"
+            autocomplete="email"
+          /><label class="check"
+            ><input type="checkbox" required /> Acepto guardar mi nombre y
+            correo en este navegador para esta demostración.</label
+          ><button class="boton boton--secundario" type="submit" disabled>
+            Inscribirme (demo)
+          </button>
+        </form>
+        <noscript
+          ><p>Activa JavaScript para guardar la inscripción local.</p></noscript
+        >
+        <p id="estado-inscripcion" role="status"></p>
+        <button
+          type="button"
+          id="borrar-inscripcion"
+          class="boton-favorito"
+          hidden
+        >
+          Eliminar mi inscripción
+        </button>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="contenedor">
+        <div class="barra">
+          <a class="logo" href="index.html"
+            ><span class="logo__nombre centrar-texto"
+              >Blog<span class="logo__bold">DeCafé</span></span
+            ></a
+          >
+          <nav class="navegacion" aria-label="Navegación principal">
+            <a href="index.html" class="navegacion__enlace">Inicio</a
+            ><a href="nosotros.html" class="navegacion__enlace">Nosotros</a
+            ><a href="cursos.html" class="navegacion__enlace">Cursos</a
+            ><a href="contacto.html" class="navegacion__enlace">Contacto</a>
+          </nav>
+        </div>
+        <p class="footer__texto">
+          © Copyright ↁ 2022 – 2026 
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
